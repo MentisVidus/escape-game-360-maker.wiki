@@ -14,8 +14,13 @@ L'éditeur fonctionne directement dans votre navigateur, sans rien installer.
 
 👉 **[https://MentisVidus.github.io/escape-game-360-maker/editeur.html](https://MentisVidus.github.io/escape-game-360-maker/editeur.html)**
 
-Quand vous arrivez sur cette page, vous tombez d'abord sur le **formulaire**. Pour passer sur la **carte nodale** (l'interface principale, recommandée), cliquez sur le bouton **« Éditeur nodal »** en haut à droite.
-
+Quand vous arrivez sur cette page, vous tombez d'abord sur le **formulaire**.
+Pour passer sur la **carte nodale** (l'interface principale, recommandée), cliquez sur le bouton **« Éditeur nodal »** en haut à droite.
+À noter que la carte nodale n'est pour le moment pas disponible sur la branche principale du dépôt. Pour la tester, suivre les liens ci-dessous.
+| Version | Lien | Branche / source | Statut |
+|---------|------|------------------|--------|
+| **Nodal map** (carte React) | [feat-nodal-map--eg360.netlify.app](https://feat-nodal-map--eg360.netlify.app/) | `feat/nodal-map` | 🟡 Branche de travail, **utilisable** — pas de chantier en cours, ce qui est livré est censé fonctionner |
+| **C7.5** (chantier actuel) | [feat-c7-5-smoke-persistence--eg360.netlify.app](https://feat-c7-5-smoke-persistence--eg360.netlify.app/) | `feat/c7-5-smoke-persistence` | ⚠️ **Instable** — branche de développement active, peut casser à tout moment |
 ---
 
 ## 📚 Comment utiliser ce wiki
